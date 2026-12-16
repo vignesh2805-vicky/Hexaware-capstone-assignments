@@ -1,0 +1,39 @@
+1. Course Hierarchy-Tree traversal(DFS)
+
+START
+
+CREATE root node "Training"
+
+CREATE child node "Programming"
+CREATE child node "Database"
+
+ADD Programming to Training
+ADD Database to Training
+
+ADD Java to Programming
+ADD Python to Programming
+
+ADD SQL to Database
+ADD Oracle to Database
+
+FUNCTION DisplayTree(node)
+
+    IF node is NULL
+        RETURN
+    END IF
+
+    PRINT node.name
+
+    FOR EACH child IN node.children
+        DisplayTree(child)
+    END FOR
+
+END FUNCTION
+
+CALL DisplayTree(root)
+
+STOP
+
+
+Algorithm: DFS Tree Traversal
+Time Complexity: O(n)

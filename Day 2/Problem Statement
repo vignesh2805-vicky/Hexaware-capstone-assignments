@@ -1,0 +1,67 @@
+1. Capstone problem statement
+
+Project: Training Management System – Algorithm Implementation
+Problem statement
+
+A Training Management System manages learners, courses, enrollments, course prerequisites, and attendance records.
+
+The system needs efficient ways to:
+  Organize courses in a hierarchy.
+  Search for a particular course.
+  Detect duplicate learner enrollments.
+  Identify learning paths between courses based on prerequisites.
+  Analyze attendance over a continuous period.
+The objective is to implement these operations using Java algorithms and data structures without using a database.
+
+
+2. Entity list
+
+Learner
+Course
+Enrollment
+Course Category
+Attendance
+
+3. Data-structure decisions
+
+Array
+   Use to store and process a list of learner records or assessment
+scores sequentially.
+
+Tree
+   Represents parent-child relationships
+
+Tree + DFS
+   	visits the nodes and checks each course until it finds the target
+
+HashSet
+   Prevent the same learner from enrolling in the same course more than once
+
+Graph + BFS
+   Finds a learning path between courses based on prerequisite relationships
+
+Sliding Window
+  Process a continuous portion of an array without recalculating the entire portion every time
+
+4. Summary of 5 Problems
+
+1.Course Hierarchy
+  Algorithm: Tree Traversal (DFS)
+  Data Structure: Tree
+
+2.Course Search
+  Algorithm: Depth First Search (DFS)
+  Data Structure: Tree
+
+3.Duplicate Enrollment Detection
+  Algorithm: Hashing
+  Data Structure: HashSet
+
+4.Course Learning Path
+  Algorithm: Breadth First Search (BFS)
+  Data Structure: Graph, Queue, HashSet, HashMap
+
+5.Attendance Analysis
+  Algorithm: Sliding Window
+  Data Structure: Array
+  

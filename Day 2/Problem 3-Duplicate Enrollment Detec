@@ -1,0 +1,32 @@
+3. Duplicate Enrollment Detection
+
+START
+
+CREATE EMPTY HashSet called enrollments
+
+INPUT student array
+INPUT course array
+
+FOR i = 0 TO array length - 1
+
+    CREATE key = student[i] + "-" + course[i]
+
+    IF enrollments CONTAINS key
+
+        PRINT "Duplicate Enrollment Found"
+        PRINT student[i]
+        PRINT course[i]
+
+    ELSE
+
+        ADD key TO enrollments
+        PRINT "Enrollment Added"
+
+    END IF
+
+END FOR
+
+STOP
+
+Algorithm: Hashing
+Time Complexity: O(n) average

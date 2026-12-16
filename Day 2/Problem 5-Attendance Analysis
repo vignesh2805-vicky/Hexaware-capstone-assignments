@@ -1,0 +1,33 @@
+5. Attendance Analysis
+
+START
+
+CREATE attendance array = [20, 25, 30, 15, 40, 35, 45]
+
+SET k = 3
+SET windowSum = 0
+
+FOR i = 0 TO k - 1
+    windowSum = windowSum + attendance[i]
+END FOR
+
+SET maxSum = windowSum
+
+FOR i = k TO array length - 1
+
+    windowSum = windowSum - attendance[i - k]
+    windowSum = windowSum + attendance[i]
+
+    IF windowSum > maxSum
+        maxSum = windowSum
+    END IF
+
+END FOR
+
+PRINT maxSum
+
+STOP
+
+
+ Data Structure: Array
+ Time Complexity: O(n)

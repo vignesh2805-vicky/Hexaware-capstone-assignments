@@ -1,0 +1,38 @@
+2. Course Search
+
+START
+
+FUNCTION SearchCourse(root, target)
+
+    IF root is NULL
+        RETURN FALSE
+    END IF
+
+    IF root.name EQUALS target
+        RETURN TRUE
+    END IF
+
+    FOR EACH child IN root.children
+
+        IF SearchCourse(child, target) IS TRUE
+            RETURN TRUE
+        END IF
+
+    END FOR
+
+    RETURN FALSE
+
+END FUNCTION
+
+INPUT target course
+
+IF SearchCourse(root, target) IS TRUE
+    PRINT "Course Found"
+ELSE
+    PRINT "Course Not Found"
+END IF
+
+STOP
+
+Algorithm: Depth First Search (DFS)
+Time Complexity: O(n) worst case

@@ -1,0 +1,62 @@
+4. Course Learning Path
+
+START
+
+CREATE Graph
+
+ADD Java Basics -> OOP
+ADD OOP -> Advanced Java
+ADD Advanced Java -> Spring
+
+INPUT starting course
+INPUT target course
+
+CREATE EMPTY Queue
+CREATE EMPTY HashSet called visited
+CREATE EMPTY HashMap called parent
+
+ADD starting course TO Queue
+ADD starting course TO visited
+
+WHILE Queue is NOT EMPTY
+
+    current = REMOVE FRONT FROM Queue
+
+    IF current EQUALS target course
+        BREAK
+    END IF
+
+    FOR EACH nextCourse CONNECTED TO current
+
+        IF nextCourse NOT IN visited
+
+            ADD nextCourse TO visited
+            parent[nextCourse] = current
+            ADD nextCourse TO Queue
+
+        END IF
+
+    END FOR
+
+END WHILE
+
+IF target course NOT IN visited
+    PRINT "No Learning Path Found"
+ELSE
+    CREATE EMPTY path
+
+    current = target course
+
+    WHILE current IS NOT NULL
+        ADD current TO path
+        current = parent[current]
+    END WHILE
+
+    REVERSE path
+
+    PRINT path
+END IF
+
+STOP
+
+Algorithm: Breadth First Search (BFS)
